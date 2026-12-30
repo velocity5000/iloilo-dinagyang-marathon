@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Start List | Iloilo Dinagyang Marathon</title>
+    <meta name="description" content="View the official participant start list for Iloilo Dinagyang Marathon Heritage Run 4, January 17, 2027.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://iloilodinagyangmarathon.com/start-list.html">
+    <link rel="icon" type="image/png" href="images/logos/idm-favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/start-list.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body class="inner-page start-list-page">
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="start-list-hero">
+            <div class="start-list-hero-pattern" aria-hidden="true"></div>
+            <div class="start-list-hero-content">
+                <p class="start-list-eyebrow">OFFICIAL PARTICIPANT DIRECTORY</p>
+                <h1>HERITAGE RUN 4<br><span>START LIST</span></h1>
+                <p class="start-list-event-meta"><i data-lucide="calendar-days"></i> JANUARY 17, 2027 <span></span> <i data-lucide="map-pin"></i> ILOILO CITY</p>
+            </div>
+        </section>
+
+        <section class="start-list-section">
+            <div class="start-list-container">
+                <aside class="start-list-important-notice" aria-label="Important registration notice">
+                    <div class="start-list-notice-heading">PLEASE CHECK YOUR REGISTRATION DETAILS</div>
+                    <p>PLEASE CHECK THAT YOUR NAME AND REGISTRATION DETAILS ARE CORRECT. FOR ANY REGISTRATION CONCERNS OR REQUESTS FOR CORRECTIONS, PLEASE CONTACT THE ORGANIZING COMMITTEE THROUGH:</p>
+                    <div class="start-list-contact-links">
+                        <a href="mailto:iloilodinagyangmarathon@gmail.com"><i data-lucide="mail" aria-hidden="true"></i> EMAIL THE ORGANIZERS</a>
+                        <span class="start-list-contact-separator">OR</span>
+                        <a href="https://www.facebook.com/profile.php?id=100095346411949" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-messenger" aria-hidden="true"></i> FACEBOOK MESSENGER</a>
+                    </div>
+                </aside>
+
+                <div class="start-list-intro">
+                    <div>
+                        <p class="start-list-section-label">FIND YOUR NAME</p>
+                        <h2>OFFICIAL START LIST</h2>
+                        <p class="start-list-description">Browse the participant list by race distance. Names are organized automatically by gender and age group.</p>
+                    </div>
+                    <button class="start-list-refresh" id="refreshStartList" type="button" aria-label="Refresh participant list">
+                        <i data-lucide="refresh-cw"></i><span>REFRESH LIST</span>
+                    </button>
+                </div>
+
+                <div class="start-list-notice">PARTICIPANT INFORMATION IS UPDATED PERIODICALLY.</div>
+
+                <div class="distance-tabs" role="tablist" aria-label="Select race distance">
+                    <button class="distance-tab active" type="button" role="tab" aria-selected="true" data-distance="5KM">5KM</button>
+                    <button class="distance-tab" type="button" role="tab" aria-selected="false" data-distance="10KM">10KM</button>
+                    <button class="distance-tab" type="button" role="tab" aria-selected="false" data-distance="21KM">21KM</button>
+                    <button class="distance-tab" type="button" role="tab" aria-selected="false" data-distance="42KM">42KM</button>
+                </div>
+
+                <label class="start-list-search-wrap" for="participantSearch">
+                    <i data-lucide="search" aria-hidden="true"></i>
+                    <input id="participantSearch" type="search" placeholder="SEARCH BY FIRST NAME OR LAST NAME..." autocomplete="off">
+                    <button id="clearParticipantSearch" type="button" aria-label="Clear search" hidden><i data-lucide="x"></i></button>
+                </label>
+
+                <div id="startListStatus" class="start-list-status" role="status" aria-live="polite">
+                    <span class="start-list-spinner" aria-hidden="true"></span>
+                    LOADING PARTICIPANT LIST...
+                </div>
+
+                <div id="participantDirectory" class="participant-directory" aria-live="polite"></div>
+
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <div id="floating-placeholder"></div>
+    <script src="js/start-list.js"></script>
+    <script src="js/layout.js"></script>
+</body>
+</html>
